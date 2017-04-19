@@ -9,12 +9,8 @@
 *tested using Ubuntu 16.04*
 
 <details>
-<summary>Module List</summary>
-```tested using Ubuntu 16.04```
-</details>
-
-
-
+<summary>tested using Ubuntu 16.04</summary>
+```
 `sudo add-apt-repository "deb http://ftp5.gwdg.de/pub/misc/cran/bin/linux/ubuntu xenial/"` to get the latest release of R
 
 `sudo apt-get install r-base` install R
@@ -22,6 +18,11 @@
 `wget https://download2.rstudio.org/rstudio-server-1.0.136-i386.deb` download RStudio-Server
 
 `sudo gdebi rstudio-server-1.0.136-amd64.deb` install RStudio-Server
+```
+</details>
+
+
+
 
 ### RHEL/Fedora
 
