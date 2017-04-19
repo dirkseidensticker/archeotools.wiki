@@ -11,7 +11,7 @@
 <details>
 <summary>tested using Ubuntu 16.04</summary>
 ```
-`sudo add-apt-repository "deb http://ftp5.gwdg.de/pub/misc/cran/bin/linux/ubuntu xenial/"` to get the latest release of R
+`sudo add-apt-repository "deb http://ftp5.gwdg.de/pub/misc/cran/bin/linux/ubuntu xenial/"` to get the latest release of 
 
 `sudo apt-get install r-base` install R
 
